@@ -1,6 +1,6 @@
 {
   "leagueId": "0zvgg7ncms4vefat",
-  "updatedAt": "2026-12-08T02:01:19.001175+00:00",
+  "updatedAt": "2026-12-08T18:28:46.682116+00:00",
   "gameweeks": [
     {
       "period": 1,
@@ -8142,7 +8142,7 @@
     },
     {
       "period": 14,
-      "fetchedAt": "2026-12-08T02:01:19.001175+00:00",
+      "fetchedAt": "2026-12-08T18:28:46.682116+00:00",
       "statNames": {
         "CS": "Clean Sheets",
         "GA": "Goals Against",
