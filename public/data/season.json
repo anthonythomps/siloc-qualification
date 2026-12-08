@@ -1,6 +1,6 @@
 {
   "leagueId": "0zvgg7ncms4vefat",
-  "updatedAt": "2026-12-07T08:15:12.215864+00:00",
+  "updatedAt": "2026-12-08T02:01:19.001175+00:00",
   "gameweeks": [
     {
       "period": 1,
@@ -8142,7 +8142,7 @@
     },
     {
       "period": 14,
-      "fetchedAt": "2026-12-07T08:15:12.215864+00:00",
+      "fetchedAt": "2026-12-08T02:01:19.001175+00:00",
       "statNames": {
         "CS": "Clean Sheets",
         "GA": "Goals Against",
@@ -8197,8 +8197,8 @@
         {
           "teamId": "3bc65vwams4veff6",
           "teamName": "Daniel\u2019s Decisions",
-          "score": 132.6,
-          "margin": -31.55000000000001,
+          "score": 132.7,
+          "margin": -31.450000000000017,
           "cardPointsLost": 6.0,
           "stats": {
             "CS": 1.0,
@@ -8217,7 +8217,7 @@
             "KP": 13.0,
             "HCS": 1.0,
             "CLRA": 8.0,
-            "AP": 368.0,
+            "AP": 370.0,
             "G": 3.0,
             "GAOB": 0.0,
             "Sm": 0.0,
@@ -8255,7 +8255,7 @@
           "teamId": "weuvopxqms4veff6",
           "teamName": "Kowloon Kingpins",
           "score": 164.15,
-          "margin": 31.55000000000001,
+          "margin": 31.450000000000017,
           "cardPointsLost": 12.0,
           "stats": {
             "CS": 1.0,
@@ -8312,7 +8312,7 @@
           "teamId": "ewh1kw9qms4veff7",
           "teamName": "Top 5 is a Trophy",
           "score": 75.25,
-          "margin": -43.75,
+          "margin": -44.3,
           "cardPointsLost": 3.0,
           "stats": {
             "CS": 0.0,
@@ -8368,8 +8368,8 @@
         {
           "teamId": "6v5d8wzsms4veff6",
           "teamName": "Nigel's Nippers",
-          "score": 119.0,
-          "margin": 43.75,
+          "score": 119.55,
+          "margin": 44.3,
           "cardPointsLost": 3.0,
           "stats": {
             "CS": 0.0,
@@ -8388,7 +8388,7 @@
             "KP": 9.0,
             "HCS": 0.0,
             "CLRA": 20.0,
-            "AP": 288.0,
+            "AP": 289.0,
             "G": 2.0,
             "GAOB": 0.0,
             "Sm": 0.0,
@@ -8416,7 +8416,7 @@
             "CoS": 4.0,
             "AC": 7.0,
             "ErG": 0.0,
-            "DIS": 11.0,
+            "DIS": 10.0,
             "FKG": 0.0,
             "PKM": 0.0,
             "GAO": 7.0
@@ -8425,8 +8425,8 @@
         {
           "teamId": "y5ewb9rwms4veff7",
           "teamName": "Skidderminster Harriers FC",
-          "score": 76.1,
-          "margin": -44.650000000000006,
+          "score": 75.6,
+          "margin": -47.150000000000006,
           "cardPointsLost": 6.0,
           "stats": {
             "CS": 0.0,
@@ -8440,7 +8440,7 @@
             "RCR": 0.0,
             "OG": 0.0,
             "Int": 10.0,
-            "IntB": 1.0,
+            "IntB": 0.0,
             "A": 0.0,
             "KP": 7.0,
             "HCS": 0.0,
@@ -8482,8 +8482,8 @@
         {
           "teamId": "xuywjl11ms4veff7",
           "teamName": "Willow's Wizards FFC",
-          "score": 120.75,
-          "margin": 44.650000000000006,
+          "score": 122.75,
+          "margin": 47.150000000000006,
           "cardPointsLost": 0,
           "stats": {
             "CS": 0.0,
@@ -8524,7 +8524,7 @@
             "CSO": 3.0,
             "Tk": 10.0,
             "TkW": 6.0,
-            "AER": 18.0,
+            "AER": 20.0,
             "BS": 7.0,
             "APKG": 0.0,
             "CoS": 6.0,
@@ -8654,7 +8654,7 @@
           "teamId": "lx15ursrms4veff6",
           "teamName": "Les B\u00e9b\u00e9s Lents",
           "score": 147.5,
-          "margin": -6.150000000000006,
+          "margin": -6.25,
           "cardPointsLost": 6.0,
           "stats": {
             "CS": 1.0,
@@ -8710,8 +8710,8 @@
         {
           "teamId": "ss4khtt6ms4veff7",
           "teamName": "Zeebo\u2019s Zebras",
-          "score": 153.65,
-          "margin": 6.150000000000006,
+          "score": 153.75,
+          "margin": 6.25,
           "cardPointsLost": 3.0,
           "stats": {
             "CS": 0.0,
@@ -8730,7 +8730,7 @@
             "KP": 18.0,
             "HCS": 0.0,
             "CLRA": 17.0,
-            "AP": 418.0,
+            "AP": 419.0,
             "G": 1.0,
             "GAOB": 1.0,
             "Sm": 0.0,
@@ -8739,7 +8739,7 @@
             "AFKG": 0.0,
             "AOG": 0.0,
             "Pen": 0.0,
-            "SFTP": 115.0,
+            "SFTP": 116.0,
             "PKD": 0.0,
             "PKS": 0.0,
             "SvIB": 1.0,
